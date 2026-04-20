@@ -3,6 +3,7 @@
 <head>
     <title>Preimium Ai Page Design</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
 </head>
 
 <body class="bg-[#0B0F1A] text-white">
@@ -13,21 +14,24 @@
         class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-purple-900/20 via-transparent to-orange-500/20">
         <!-- HEADER-->
         <nav class="fixed top-0 w-full z-50 bg-white/5 backdrop-blur-lg border-b border-white/10">
-
-            <div class="max-w-7xl mx-auto px-6 py-4 flex flex items-center justify-between">
-                <div class="header-logo">
+          
+ <div class="mt-12 grid grid-cols-12 gap-4 text-center ">
+            <!-- <div class="max-w-7xl mx-auto px-6 py-4 flex flex items-center justify-between"> -->
+                
+                <div class="flex justify-center col-span-2 header-logo">
                     <image src="images/Vector.png"></image>
                 </div>
-                <div>
-                    <ul class="hidden md:flex space-x-8 text-gray-300">
+                <div class="col-span-8 flex justify-center">
+                    <ul class="hidden md:flex space-x-8 text-gray-300 w-[540px] h-[24px] gap-[65px]">
 
                         <li class="hover:text-white cursor-pointer">Home</li>
                         <li class="hover:text-white cursor-pointer">Services</li>
                         <li class="hover:text-white cursor-pointer">Contact us</li>
                         <li class="hover:text-white cursor-pointer">About us</li>
                         </ui>
+              
                 </div>
-                <div>
+                <div class="col-span-2">
                     <button
                         class="bg-gradient-to-r from-orange-500 to-pink-500 px-5 py-2 rounded-lg text-sm font-medium hover:scale-105 transition duration-300 shadow-lg">Login</button>
                 </div>
@@ -35,10 +39,21 @@
         </nav>
         <!-- HERO SECTION -->
         <section class="flex justify-center pt-20 px-6 relative z-10">
-            <div class="relative w-full max-w-2xl p-8 text-center">
-
-
-                <h1 class="text-3xl md:text-5xl font-bold leading-tight">
+            <div class="relative w-full max-w-5xl mt-8 text-center">
+                <!-- Avatar -->
+                <div class="flex justify-center mt-3 ">
+                    <div class="flex justify-center -space-x-2">
+                        <img src="images/hero-sec-img1.png" class="rounded-full border border-white">
+                        <img src="images/hero-sec-img2.png" class="rounded-full border border-white ">
+                        <img src="images/hero-sec-img3.png" class="rounded-full border border-white ">
+                        <img src="images/hero-sec-img4.png" class="rounded-full border border-white ">
+                    </div>
+                    <div>
+                        <img class="w-[83px]" src="images/star.png">
+                        <p class="w-[142px] h-[22px] top-[19px] weight[400px] text-base font-normal">115+ happy clients</p>
+                    </div>
+                </div>
+                <h1 class="w-[1005px] h-[176px] md:text-7xl font-bold leading-tight">
                     Automate <span class="text-orange-400">Intelligence</span><br>
                     Accelerate Growth
                 </h1>
@@ -92,29 +107,29 @@
                     <image class="max-w-full h-auto  " src="images/feature-img.png"></image>
                 </div>
             </div>
-             <div class="mt-12 grid grid-cols-2 gap-4 text-center">
-            <div class="bg-white/10 backdrop-blur-lg p-5 rounded-xl border border-white/20">
-                        <h3 class="font-semibold">Smart Analytics</h3>
-                        <p class="text-gray-400 text-sm">AI-based insights</p>
-                   </div>
-                     <div class="bg-white/10 backdrop-blur-lg p-5 rounded-xl border border-white/20">
-                        <h3 class="font-semibold">Smart Analytics</h3>
-                        <p class="text-gray-400 text-sm">AI-based insights</p>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-lg p-5 rounded-xl border border-white/20">
-                        <h3 class="font-semibold">Smart Analytics</h3>
-                        <p class="text-gray-400 text-sm">AI-based insights</p>
-                    </div>
-                   <div class="bg-white/10 backdrop-blur-lg p-5 rounded-xl border border-white/20">
-                        <h3 class="font-semibold">Smart Analytics</h3>
-                        <p class="text-gray-400 text-sm">AI-based insights</p>
-                    </div>
+            <div class="mt-12 grid grid-cols-2 gap-4 text-center">
+                <div class="bg-white/10 backdrop-blur-lg p-5 rounded-xl border border-white/20">
+                    <h3 class="font-semibold">Smart Analytics</h3>
+                    <p class="text-gray-400 text-sm">AI-based insights</p>
                 </div>
-        
+                <div class="bg-white/10 backdrop-blur-lg p-5 rounded-xl border border-white/20">
+                    <h3 class="font-semibold">Smart Analytics</h3>
+                    <p class="text-gray-400 text-sm">AI-based insights</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-lg p-5 rounded-xl border border-white/20">
+                    <h3 class="font-semibold">Smart Analytics</h3>
+                    <p class="text-gray-400 text-sm">AI-based insights</p>
+                </div>
+                <div class="bg-white/10 backdrop-blur-lg p-5 rounded-xl border border-white/20">
+                    <h3 class="font-semibold">Smart Analytics</h3>
+                    <p class="text-gray-400 text-sm">AI-based insights</p>
+                </div>
+            </div>
+
 
         </div>
         <!-- END FEATURE SECTION -->
-        <!-- Number & state section -->
+        <!-- Number & state section --> `
         <section class="mt-20 px-6 flex justify-center">
             <div class="relative w-full max-w-5xl bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl p-8">
 
