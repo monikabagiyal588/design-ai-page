@@ -10,11 +10,11 @@
     <div class="relative overflow-hidden min-h-screen flex flex-col">
 
 
-        <div class="absolute inset-y-0 left-0 w-1/2 bg-[url('images/hero-sec-left-backimg.png')] bg-cover bg-center">
+        <div class="absolute inset-y-0 left-0 w-1/2 bg-[url('images/hero-sec-left-backimg.png')] bg-cover bg-center bottom-40 ">
         </div>
 
         <!-- Right Background -->
-        <div class="absolute inset-y-0 right-0 w-1/2 bg-[url('images/hero-sec-right-backimg.png')] bg-cover bg-center">
+        <div class="absolute inset-y-0 right-0 w-1/2 bg-[url('images/hero-sec-right-backimg.png')] bg-cover bg-center bottom-40">
         </div>
 
         <div class="relative z-10 h-full flex flex-col ">
@@ -26,11 +26,11 @@
                 <div class="w-[1202px] mt-12 grid grid-cols-12 gap-4 text-center ">
                     <!-- <div class="max-w-7xl mx-auto px-6 py-4 flex flex items-center justify-between"> -->
 
-                    <div class="col-span-2 header-logo">
+                    <div class="col-span-2 header-logo flex justify-center">
                         <img src="images/Vector.png"></img>
                     </div>
                     <div class="col-span-8 flex justify-center">
-                        <ul class="hidden md:flex text-gray-300  gap-[65px] p-2 font-bold text-[22px]">
+                        <ul class="hidden md:flex  gap-[65px] p-2 text-[#FFFFFF]-400 text-[22px]">
 
                             <li class="hover:text-white cursor-pointer ">Home</li>
                             <li class="hover:text-white cursor-pointer ">Services</li>
@@ -41,33 +41,36 @@
                     </div>
                     <div class=" right-[364px] col-span-2">
                         <button
-                            class="w-[120px] h-[50px] bg-[#FF541F]  rounded-[10px] text-sm font-medium">Login</button>
+                            class="w-[120px] h-[50px] bg-[#FF541F]  rounded-[10px] text-[20px] font-bold">Login</button>
                     </div>
                 </div>
             </nav>
             <!-- HERO SECTION -->
 
             <section class="text-center mt-5 py-20 px-6 relative">
-                <div class="w-[354.75px] h-[75.49px] inline-flex items-center gap-2 px-4 py-2 rounded-full mb-6">
-                    <div class="w-[151.84px] h-[45.33px] flex -space-x-2">
+                <div class="w-[354.75px] h-[75.49px] inline-flex items-center gap-2 px-4 py-2  border border-[0.94px] border-white/15 rounded-[50.9px] 
+bg-gradient-to-r from-[rgba(255,84,31,0.13)] to-[rgba(255,84,31,0.04)] mb-6">
+
+                    <div class="w-[151.84px] h-[45.33px] flex -space-x-2 ">
                         <img src="images/hero-sec-img1.png" class="w-[40.70] h-[40.79px] rounded-full border" />
                         <img src="images/hero-sec-img2.png" class="w-[40.70] h-[40.79px] rounded-full border" />
                         <img src="images/hero-sec-img3.png" class="w-[40.70] h-[40.79px] rounded-full border" />
                         <img src="images/hero-sec-img4.png" class="w-[40.70] h-[40.79px] rounded-full border" />
                     </div>
 
-                    <div class="flex flex-col items-start">
+                    <div class="flex flex-col items-start gap-1">
                         <img src="images/hero-sec-star.png">
-                        <span class="text-white-400 text-sm ">115+ happy clients</span>
+                        <span class="text-[#FFFFFFA6] text-sm ">115+ happy clients</span>
                     </div>
                 </div>
 
-                <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+
+                <h1 class="text-[80px] font-[700] ">
                     Automate <span class="text-orange-400">Intelligence</span>.<br>
                     Accelerate Growth.
                 </h1>
 
-                <p class="text-white-400 mt-6 w-[681px] mx-auto text-[22px]">Our AI-powered SaaS platform empowers
+                <p class="text-[#FFFFFFB2] mt-6 w-[681px] mx-auto text-[22px]">Our AI-powered SaaS platform empowers
                     businesses to
                     streamline
                     operations,
@@ -78,7 +81,7 @@
                     <button class="bg-orange-500 px-6 py-3 rounded-md hover:bg-orange-600">
                         Get Started
                     </button>
-                    <button class="px-6 py-3 rounded-md hover:border-white">
+                    <button class="px-6 py-3 rounded-[10px] border border-[#FCFCFC3B]">
                         See Details
                     </button>
                 </div>
@@ -86,27 +89,25 @@
 
             </section>
             <!-- STATS SECTION -->
-            <section class=" md:mx-10 w-full bg-black">
-                <div class="grid grid-cols-5 text-center items-center justify-center px-10 py-10">
-                    <div class="">
-
-                        <p class="text-orange-400 text-[23px]">Clients</p>
+            <section class="w-full border border-[#FFFFFF1A] bottom backdrop-blur-md ">
+                <div class="grid grid-cols-5 text-center items-center justify-center px-10 py-10 border border-[#FFFFFF1A]">
+                    <div>
+                        <p class="text-[#FF541F] text-[23px]">Clients</p>
                         <span class="text-white-700 text-[46px]">120K+</span>
                     </div>
                     <div class=" justify-center">
                         <img src="images/stae-sec-line.png">
                     </div>
-                    <div class="">
+                    <div>
 
-                        <p class="text-orange-400 text-[23px]">Projects</p>
+                        <p class="text-[#FF541F] text-[23px]">Projects</p>
                         <span class="text-white-700 text-[46px]">150+</span>
                     </div>
                     <div class="flex justify-center">
                         <img src="images/stae-sec-line.png">
                     </div>
-                    <div class="">
-
-                        <p class="text-orange-400 text-[23px]">5 Star Reviews</p>
+                    <div>
+                        <p class="text-[#FF541F] text-[23px]">5 Star Reviews</p>
                         <span class="text-white-700 text-[46px]">32K+</span>
                     </div>
                 </div>
@@ -117,27 +118,27 @@
     <!-- FEATURE SECTION -->
     <section class="bg-black mt-15 px-6 md:px-16">
         <div class="w-[1200px] h-[674px] mx-auto">
-            <div class="flex w-full">
-                <div class="max-w-5xl mx-auto
+            <div class="flex grid grid-cols-12 w-full">
+                <div class="col-span-8 px-6 mx-auto
             ">
-                    <h2 class="text-2xl md:text-5xl font-bold leading-tight">
+                    <h2 class="text-[64px] font-400 leading-tight">
                         Designed for Designers. <br>
-                        Powered by <span class="text-orange-400">AI.</span>
-                    </h2>
-                    <p class="text-white-400 mt-4 max-w-xl text-[18px]">Unlock the full potential of your creativity
+                        Powered by <span class="text-orange-700">AI.</span></h2>
+                    
+                    <p class="text-[#FFFFFFD9] mt-4  text-[18px] pr-6">Unlock the full potential of your creativity
                         with our
                         AI-powered design
                         assistant. Explore new dimensions of desig</p>
                 </div>
-                <div class="w-1/2 flex justify-center left-5">
+                <div class="col-span-4 flex justify-center left-5">
                     <image class="max-w-full h-auto  " src="images/feature-img.png"></image>
                 </div>
             </div>
             <div class="relative grid md:grid-cols-2 gap-6 mt-14  mx-auto ">
                 <!-- Card 1 -->
                 <div
-                    class="w-[468px] h-[199px] rounded-[20px] bg-gradient-to-br from-transparent to-[#FF3C00]/20 p-6 rounded-2xl relative hover:scale-105 transition">
-                    <p class="w-[354.42px] h-[58px] left-[20px] text-gray-400 text-[18px] leading-[19.2px]  ">
+                    class="w-[468px] h-[199px] rounded-[20px] bg-gradient-to-br from-transparent to-[#FF3C00]/20 p-6 rounded-2xl relative ">
+                    <p class="w-[354.42px] h-[58px] left-[20px] text-[#D9D9D9D9] font-[400] text-[18px] leading-[19.2px]  ">
                         Skip the blank canvas and spark creativity instantly. Our AI generates high-quality, on-brand
                         design concepts within seconds
                     </p>
@@ -152,8 +153,8 @@
 
                 <!-- Card 2 -->
                 <div
-                    class="w-[712px] h[199px] rounded-[20px] absolute  right-[120px] bg-gradient-to-br from-transparent to-[#FF3C00]/20 p-6 rounded-2xl relative hover:scale-105 transition">
-                    <p class="w-[448.03px] h-[58px] text-gray-400 text-[18px]  leading-[19.2px] ">
+                    class="w-[712px] h[199px] rounded-[20px] absolute  right-[120px] bg-[#272829B2] p-6 border border-[#FF541F33] border-[1.25px] relative ">
+                    <p class="w-[448.03px] h-[58px] text-[#D9D9D9D9] font-[400] text-[18px]  leading-[19.2px] ">
                         No two creators are the same, and neither are their styles. Our AI learns from your inputs,
                         understands your aesthetic preferences, and fine-tunes every design
                     </p>
@@ -167,8 +168,8 @@
 
                 <!-- Card 3 -->
                 <div
-                    class="w-[712px] h[199px] rounded-[20px]  bg-gradient-to-br from-transparent to-[#FF3C00]/20 p-6 relative hover:scale-105 transition">
-                    <p class="w-[452.83px] h-[58px] text-gray-400 text-[18px] text-gray-400 text-sm">
+                    class="w-[712px] h[199px] rounded-[20px]  bg-[#272829B2] p-6 border border-[#FF541F33] border-[1.25px] relative ">
+                    <p class="w-[452.83px] h-[58px] text-[#D9D9D9D9] font-[400]text-[18px] ">
                         Design once, export anywhere. Whether you need high-res graphics for print, responsive visuals
                         for the web, mobile-optimized assets,
                     </p>
@@ -182,8 +183,8 @@
 
                 <!-- Card 4 -->
                 <div
-                    class="w-[468px] h-[199px] rounded-[20px] left-[120px] bg-gradient-to-br from-transparent to-[#FF3C00]/20 p-6 rounded-2xl relative hover:scale-105 transition">
-                    <p class="w-[327.36px] h-[58px] text-gray-400 text-[18px] text-gray-400 text-sm">
+                    class="w-[468px] h-[199px] rounded-[20px] left-[120px] bg-gradient-to-br from-transparent to-[#FF3C00]/20 p-6 rounded-2xl relative ">
+                    <p class="w-[327.36px] h-[58px] text-[18px] text-[#D9D9D9D9] font-[400]">
                         Say goodbye to repetitive tweaks and endless back-and-forths. With intuitive prompt-based
                         editing
                     </p>
@@ -201,7 +202,7 @@
 
     <!-- END FEATURE SECTION -->
     <!-- Number & state section --> `
-    <section class="bg-black mt-15 px-6 md:px-16">
+    <section class="bg-black mt-15 px-6 md:px-16 ">
         <div class="max-w-6xl mx-auto px-6">
 
             <!-- Top Text -->
@@ -296,13 +297,13 @@
     <section class="bg-[#000000] text-white py-20 px-6">
         <!-- Heading -->
         <div class="text-center max-w-2xl mx-auto">
-            <h2 class="text-4xl md:text-5xl font-bold">
+            <h2 class="text-[64px] font-700">
                 Choose the Plan <br /> That’s Right for You
             </h2>
         </div>
         <div class="bg-[url('images/pricing-bgimg.png')] bg-cover ">
             <div class="text-center max-w-2xl mx-auto">
-                <p class="text-center max-w-2xl mx-auto text-gray-400 mt-4 text-[18px]">
+                <p class="text-center max-w-2xl mx-auto text-[#D9D9D9] mt-4 text-[20px]">
                     Giving you access to essential features and over 1,000 creative tools. Upgrade to the Pro Plan to
                     unlock
                     powerful AI capabilities, cloud syncing, and a whole new level of creative freedom.
@@ -318,7 +319,7 @@
 
                 <!-- Cards -->
                 <!-- FREE -->
-                <div class="bg-[#111] p-6  rounded-xl border border-gray-800">
+                <div class="bg-[#111] p-6  rounded-xl border border-[#FFFFFF1A]">
                     <h3 class="text-lg mb-2">Free</h3>
                     <p class="text-white-400 text-sm mb-4">
                         Everything you need to supercharge your productivity.
@@ -356,7 +357,7 @@
                     </ul>
                     <div class="flex justify-center mx-auto mt-5  ">
                         <button
-                            class="bg-[#3e2723bf] border border-white-700 px-10 py-3 text-white-400 rounded-lg text-[18px]">
+                            class="bg-[#3e2723bf] border border-[#FFFFFF12] px-10 py-3 text-white-400 rounded-lg text-[18px]">
                             Subscribe >
                         </button>
 
@@ -364,7 +365,7 @@
                 </div>
 
                 <!-- PRO (Highlighted) -->
-                <div class="relative p-[1px]  rounded-xl bg-gradient-to-b from-[#FF3C00] to-transparent scale-105">
+                <div class="relative p-[1px]  rounded-xl bg-gradient-to-b from-[#FF3C00] to-transparent scale-105 ">
 
                     <div class="bg-[#111] p-6 rounded-xl h-full">
                         <h3 class="text-lg mb-2 text-orange-400">Pro</h3>
@@ -419,7 +420,7 @@
                         </ul>
                         <div class="flex justify-center mx-auto mt-5  ">
                             <button
-                                class="bg-orange-500 border border-white-700 px-10 py-3 text-white-400 rounded-lg text-[18px]">
+                                class="bg-orange-500  border border-[#FFFFFF12] px-10 py-3 text-white-400 rounded-lg text-[18px]">
                                 Subscribe >
                             </button>
 
@@ -430,7 +431,7 @@
                 </div>
 
                 <!-- TEAM -->
-                <div class="bg-[#111] p-6  rounded-xl border border-white-800">
+                <div class="bg-[#111] p-6  rounded-xl border border-[#FFFFFF1A]">
                     <h3 class="text-lg mb-2">Team</h3>
                     <p class="text-white-400 text-sm mb-4">
                         Everything you need to supercharge your productivity.
@@ -473,7 +474,7 @@
 
                     <div class="flex justify-center mx-auto mt-5  ">
                         <button
-                            class="bg-[#3e2723bf] border border-white-700 px-10 py-3 text-white-400 rounded-lg text-[18px]">
+                            class="bg-[#3e2723bf] border border-[#FFFFFF12] px-10 py-3 text-white-400 rounded-lg text-[18px]">
                             Subscribe >
                         </button>
 
@@ -497,7 +498,7 @@
                 <div class="w-full px-10 text-center">
                     <h2 class="text-[64px] font-white-700">Frequently Asked
                         Questions</h2>
-                    <p class="text-white-400 text-xl ">Got questions? We've got answers. Find everything you need to
+                    <p class="text-[#D9D9D9] text-[20px] ">Got questions? We've got answers. Find everything you need to
                         know about using our platform,
                         plans, and features.</p>
 
@@ -506,10 +507,10 @@
                     <!-- FAQ Item -->
                     <div class="border-b border-gray-700 pb-4">
                         <div class="w-full flex justify-between items-center text-left">
-                            <span class="text-xl text-white-400">What is this platform used for?</span>
+                            <span class="text-[20px] text-white-400">What is this platform used for?</span>
                             <img src="images/faq-arrow-down.png">
                         </div>
-                        <p class="mt-3 text-white-400 text-[18px]">
+                        <p class="mt-3 text-[#919191] text-[18px]">
                             It’s an AI-powered design assistant that helps you generate, customize, and export
                             creative
                             assets in seconds—whether for personal projects, brand work, or commercial use.
@@ -518,26 +519,26 @@
 
                     <div class="border-b border-gray-700 pb-4">
                         <div class="w-full flex justify-between items-center text-left">
-                            <span class="text-lg font-medium">What happens if I hit my free generation limit?</span>
+                            <span class="text-[20px] ">What happens if I hit my free generation limit?</span>
                             <img src="images/faq-arrow-down.png">
                         </div>
                     </div>
                     <div class="border-b border-gray-700 pb-4">
                         <div class="w-full flex justify-between items-center text-left">
-                            <span class="text-lg font-medium">Do I need design experience to use it?</span>
+                            <span class=" text-[20px]">Do I need design experience to use it?</span>
                             <img src="images/faq-arrow-down.png">
                         </div>
                     </div>
                     <div class="border-b border-gray-700 pb-4">
                         <div class="w-full flex justify-between items-center text-left">
-                            <span class="text-lg font-medium">Can I collaborate with my team?</span>
+                            <span class="text-[20px]">Can I collaborate with my team?</span>
                             <img src="images/faq-arrow-down.png">
                         </div>
                     </div>
 
                     <div class="border-b border-gray-700 pb-4">
                         <div class="w-full flex justify-between items-center text-left">
-                            <span class="text-lg font-medium">Is it really free to use?</span>
+                            <span class="text-[20px]">Is it really free to use?</span>
                             <img src="images/faq-arrow-down.png">
                         </div>
                     </div>
@@ -546,9 +547,9 @@
             </div>
 
             <!-- Gradient Decoration -->
-            <div
+            <!-- <div
                 class="border fixed right-0 top-0 h-full w-1/4 bg-gradient-to-b from-orange-500/30 to-transparent blur-3xl">
-            </div>
+            </div> -->
 
             <div class="relative py-20 overflow-hidden col-span-2"><img class="absolute right-0 bottom-0  opacity-80"
                     src="images/faq-right-circle.png"></div>
@@ -561,7 +562,7 @@
         class="bg-gradient-to-l from-orange-500/50  max-w-5xl mx-auto flex justify-center px-20 mt-10 border border-gray-200  rounded-2xl ">
         <div class="grid place-items-center mt-5 py-5  h-full  ">
             <h2 class="text-[64px] font-bold">Ready to Design Smarter?</h2>
-            <p class="mt-5 max-w-xl px-10 texts-center">Whether you're a freelancer, a team, or a growing agency—our
+            <p class="mt-5 px-20 text-center text-[#FFFFFFCC] text-[20px]">Whether you're a freelancer, a team, or a growing agency—our
                 tools adapt to your workflow. Design faster. Deliver better.</p>
             <button class="flex b-0 mt-4 bg-orange-500 px-6 py-3 rounded-lg">
                 Get Started <img class="px-1 py-1 " src="images/cta-vector.png">
@@ -573,21 +574,21 @@
 
     <!-- FOOTER SECTION -->
     <footer class="bg-gradient-to-l from-orange-500/10 text-gray-300 py-10 mt-10">
-        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-20">
+        <div class="max-w-6xl mx-auto flex grid grid-cols-12 gap-10">
 
             <!-- About -->
-            <div>
+            <div class="col-span-4">
                 <h3 class="text-white-700  mb-3 text-[32px]">About Us</h3>
-                <p class="text-grey-400 text-[18px]">
+                <p class="text-[#BCBCBC] text-[18px]">
                     We’re a team of designers, engineers, and innovators building AI tools that empower anyone to turn
                     imagination into stunning visuals—faster, smarter, and effortlessly.
                 </p>
             </div>
 
             <!-- Services -->
-            <div>
+           <div class="col-span-2">
                 <h3 class="text-orange-700  mb-3 text-[24px]">Useful Links</h3>
-                <ul class="space-y-2 text-grey-400 text-[18px]">
+                <ul class="space-y-2 text-[#BCBCBC] text-[18px]">
                     <li>About</li>
                     <li>Services</li>
                     <li>Team</li>
@@ -596,9 +597,9 @@
             </div>
 
             <!-- Support -->
-            <div>
+            <div class="col-span-3">
                 <h3 class="text-orange-700  mb-3 text-[24px]">Help</h3>
-                <ul class="space-y-2 text-grey-400 text-[18px]">
+                <ul class="space-y-2 text-[#BCBCBC] text-[18px]">
                     <li>Customer Support</li>
                     <li>Terms & Conditions</li>
                     <li>Privacy Policy</li>
@@ -607,11 +608,11 @@
             </div>
 
             <!-- Contact -->
-            <div>
+           <div class="col-span-3">
                 <h3 class="text-orange-700  mb-3 text-[24px]">Connect With Us</h3>
-                <p class="text-grey-400 text-[18px]">27 Division St, New York,NY 10002, USA</p>
-                <p class="text-grey-400 text-[18px]">+123 324 2653</p>
-                <p class="text-grey-400 text-[18px]">username@mail.com</p>
+                <p class="text-[#BCBCBC] text-[18px]">27 Division St, New York,NY 10002, USA</p>
+                <p class="text-[#BCBCBC] text-[18px]">+123 324 2653</p>
+                <p class="text-[#BCBCBC] text-[18px]">username@mail.com</p>
 
             </div>
 
